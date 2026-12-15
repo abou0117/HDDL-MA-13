@@ -1,0 +1,11 @@
+data/
+checkpoints/
+logs/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+_removed_*/
+*.pt
+results/demo/
+results/lr_search/
+.DS_Store

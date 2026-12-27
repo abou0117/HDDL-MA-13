@@ -17,6 +17,7 @@ de Fourier.
 - `run_all.sh` : lance toute la suite d'expériences
 - `notebooks/` : vérification des données, recherche du learning rate, vue du pipeline
 - `splits/` : indices de validation fixés
+- `docs/pipeline_explication.pdf` : le pipeline expliqué en détail (figures, suite du projet, pistes d'interprétation)
 
 ## Ordre d'exécution
 
